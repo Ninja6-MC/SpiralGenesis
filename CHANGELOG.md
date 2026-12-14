@@ -9,6 +9,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-15
+
+**1.0.0 is the 1.0.0-beta.4 plugin with a new version string.** No plugin code changed
+between the two, so everything verified for 1.0.0-beta.4 holds for 1.0.0, and the
+`data.yml` and `config.yml` formats are unchanged.
+
+**Compatibility** is unchanged: Paper, Purpur, other Paper forks and Folia on Minecraft
+1.20.x, 1.21.x and 26.1 to 26.3. CI boots the plugin on Paper and Folia at 1.20.4,
+1.21.11, 26.2 and 26.3, and sends a real client through the allocation gate on 1.21.11
+and 26.3 on both platforms, including a respawn repair. PaperMC has published Folia 26.3
+only as experimental (alpha) builds, and CI uses the latest of those. Folia is verified by
+CI only: it has had no live-server soak, and the scheduler path that re-asserts a refused
+spawn teleport is not covered, because Folia does not route async teleports through the
+teleport event. Paper 26.3 also ran 1.0.0-beta.4 on live servers with real players,
+including a Bedrock first allocation, without errors. Minecraft 26.1 and newer need the
+server to run on Java 25; Java 21 is enough for 1.20 and 1.21.
+
+**Upgrading** from 1.0.0-beta.4 is in place and needs nothing: stop the server, copy
+`plugins/SpiralGenesis`, and replace the jar. An upgrade from an earlier release also takes
+that release's upgrade notes. Rolling back to 1.0.0-beta.4 keeps every plot and recorded
+structure, since the files are the same.
+
 ### Changed
 - The README compatibility statement now says what each platform's verification
   covers. Folia, including 26.3 on PaperMC's alpha builds, is verified by CI only,

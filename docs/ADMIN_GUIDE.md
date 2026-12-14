@@ -1092,6 +1092,9 @@ same copy first all the same. A player allocated while 1.0.0-beta.3 runs is neve
 kit, so give it by hand; 1.0.0-beta.3 also leaves the owed marker in place if you
 reassign that player, so the kit then runs at the new plot.
 
+1.0.0 leaves the `data.yml` format as 1.0.0-beta.4 wrote it, so its `data.yml` can go back
+under the 1.0.0-beta.4 jar unchanged. Take the same copy first all the same.
+
 ### When `data.yml` cannot be read
 
 A missing file, or one that is empty, is a fresh install: the spiral starts at index 0.
