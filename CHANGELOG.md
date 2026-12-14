@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- The README compatibility statement now says what each platform's verification
+  covers. Folia, including 26.3 on PaperMC's alpha builds, is verified by CI only,
+  with a real client and a respawn repair but no live-server soak, and one scheduler
+  path for a refused spawn teleport is not covered.
+
 ## [1.0.0-beta.4] - 2026-11-11
 
 **Compatibility** is unchanged from 1.0.0-beta.3: Paper, Purpur, other Paper forks and
