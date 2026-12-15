@@ -92,6 +92,25 @@ hold.
 A failure while uploading to one destination does not stop the others. That
 destination is retried later by a new dispatch that selects only it.
 
+### Live server testing
+
+The candidate run is the required check on the artifact. Putting the candidate
+JAR on a live test server is a check on the code, so it is needed only when the
+code is not already covered by a live soak. Before tagging, compare the
+candidate's source with the last release that ran live:
+
+```bash
+git diff <last-live-tested-tag> <candidate-source-sha> -- src build.gradle.kts gradle settings.gradle.kts
+```
+
+- An empty diff means the release changes the version string and the docs only.
+  The earlier soak covers the code, so no new live soak is needed. The
+  candidate's boots on the supported servers show that the JAR loads, and the
+  changelog says that no plugin code changed.
+- Any change in that diff needs the candidate JAR live on a test server first,
+  pinned to its SHA-256, before the tag. Anything beyond a bounded read on a
+  production server still needs the owner's yes (see the live-server rules).
+
 ## Credentials
 
 The candidate job and `plan` have `contents: read`, no registry credentials
