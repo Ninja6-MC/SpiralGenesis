@@ -323,6 +323,7 @@ jobs:
             26.1.2
             26.2
             26.3
+            26.4
       - name: Verify the published Modrinth version
         if: steps.state.outputs.state == 'absent'
         env:
