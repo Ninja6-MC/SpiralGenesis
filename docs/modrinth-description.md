@@ -238,7 +238,7 @@ runs. Paper 26.4 is booted in CI and has also been run on our own servers; Paper
 published 26.4 only as experimental (alpha) builds so far, and CI uses the latest of those.
 Folia 26.4 is not claimed yet: PaperMC has published no Folia 26.4 build, and it will be
 added in a later patch release once its CI legs pass. Folia is
-supported across the same range as Paper. PaperMC has published Folia 26.3 only as
+supported on every other version Paper is. PaperMC has published Folia 26.3 only as
 experimental (alpha) builds so far, and CI verifies Folia 26.3 against the latest of
 those, including a real client passing through the allocation gate and a respawn
 repair. Folia is verified by CI only: it has had no live-server soak. One Folia path
