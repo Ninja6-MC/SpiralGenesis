@@ -280,6 +280,13 @@ jobs:
             platform: paper
             minecraft: '26.3'
             java: '25'
+          # PaperMC publishes Paper 26.4 only on its experimental (alpha) channel so far.
+          # smoke-test.sh takes the latest build whatever its channel. There is no 26.4
+          # protocol client yet, so the real-player entries stay on 26.3 for now.
+          - label: 'paper 26.4'
+            platform: paper
+            minecraft: '26.4'
+            java: '25'
           - label: 'paper 26.3 real player through the gate'
             platform: paper
             minecraft: '26.3'
