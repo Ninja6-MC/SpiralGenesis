@@ -247,11 +247,11 @@ in the [admin guide](docs/ADMIN_GUIDE.md).
 | Velocity / BungeeCord | ❌ — proxies have no world to allocate in; install on the backend servers |
 
 Built against the 1.20.4 API, which newer servers still accept. CI boots the plugin on
-Paper and Folia at 1.20.4, 1.21.11, 26.2 and 26.3 and on Paper at 26.4, and runs
+Paper and Folia at 1.20.4, 1.21.11, 26.2 and 26.3 and on Paper at 26.4 and 26.4.1, and runs
 allocation against real generated terrain on each, so the range is checked on every change
 rather than assumed. Paper 26.3 is also verified with real clients in CI and in isolated
-runs. Paper 26.4 is booted in CI and is being run on our own servers; PaperMC has
-published 26.4 only as experimental (alpha) builds so far, and CI uses the latest of those.
+runs. Paper 26.4 and 26.4.1 are booted in CI and is being run on our own servers; PaperMC has
+published 26.4 and 26.4.1 only as experimental (alpha) builds so far, and CI uses the latest of those.
 Folia 26.4 is not claimed yet: PaperMC has published no Folia 26.4 build, and it will be
 added in a later patch release once its CI legs pass. Folia is
 supported on every other version Paper is. PaperMC has published Folia 26.3 only as
