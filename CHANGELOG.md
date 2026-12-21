@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 **Compatibility:** Paper, Purpur and other Paper forks on Minecraft 1.20.x, 1.21.x and
 26.1 to 26.4, and Folia on 1.20.x, 1.21.x and 26.1 to 26.3. CI boots the plugin on Paper
-at 26.4, and it is being run on our own servers. PaperMC has published 26.4 only as
+at 26.4 and 26.4.1, and 26.4 is being run on our own servers. PaperMC has published 26.4 and 26.4.1 only as
 experimental (alpha) builds so far, and CI uses the latest of those. Folia 26.4 is not
 claimed yet, because PaperMC has published no Folia 26.4 build; it is added in a later
 patch release once its CI legs pass. Minecraft 26.1 and newer need the server to run on
@@ -26,7 +26,7 @@ Java 25.
 jar.
 
 ### Added
-- Minecraft 26.4 on Paper, in the Modrinth and Hangar version lists.
+- Minecraft 26.4 and 26.4.1 on Paper, in the Modrinth and Hangar version lists.
 
 ## [1.0.0] - 2026-12-15
 

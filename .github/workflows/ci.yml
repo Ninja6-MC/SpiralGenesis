@@ -287,6 +287,10 @@ jobs:
             platform: paper
             minecraft: '26.4'
             java: '25'
+          - label: 'paper 26.4.1'
+            platform: paper
+            minecraft: '26.4.1'
+            java: '25'
           - label: 'paper 26.3 real player through the gate'
             platform: paper
             minecraft: '26.3'

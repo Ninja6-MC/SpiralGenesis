@@ -13,8 +13,8 @@ from pathlib import Path
 TAG = re.compile(r"^v([0-9]+)\.([0-9]+)\.([0-9]+)(?:-(alpha|beta|rc)\.([0-9]+))?$")
 SHA = re.compile(r"^[0-9a-f]{40}$")
 DESTINATIONS = ["github", "modrinth", "hangar"]
-# Folia has no 26.4 build yet, so 26.4 is Paper only until it does.
-TESTS = ["gradle-test"] + [f"{platform}-{version}-smoke" for version in ("1.20.4", "1.21.11", "26.2", "26.3") for platform in ("paper", "folia")] + ["paper-26.4-smoke"]
+# Folia has no 26.4 build yet, so 26.4 and 26.4.1 are Paper only until it does.
+TESTS = ["gradle-test"] + [f"{platform}-{version}-smoke" for version in ("1.20.4", "1.21.11", "26.2", "26.3") for platform in ("paper", "folia")] + ["paper-26.4-smoke", "paper-26.4.1-smoke"]
 
 
 def details(tag):
