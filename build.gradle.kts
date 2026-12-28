@@ -11,7 +11,7 @@ plugins {
     // API, which now returns 403 ("Unknown Paper Version"), and every 3.x release that
     // speaks the v3 API requires Gradle 9. Use scripts/dev-server.sh until the wrapper is
     // upgraded; it resolves servers the same way .github/scripts/smoke-test.sh does.
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
     // Hangar has no publish API that a generic action can drive, so publication goes
     // through PaperMC's own Gradle plugin. Modrinth is published from the workflow.
     id("io.papermc.hangar-publish-plugin") version "0.1.4"
